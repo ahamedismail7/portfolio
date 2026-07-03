@@ -1,0 +1,221 @@
+.hero-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    padding-top: 40px;
+}
+
+.welcome-text{
+    font-family: Copperplate, Papyrus, fantasy;
+    color: darkred;
+    font-weight: bold;
+    font-size: 32px;
+    max-width: 350px;
+    text-align: center;
+}
+
+.base-img{
+    height: 550px;
+}
+body{
+    background-image: url(./b262218c48f71d3c602de8fbd12d0c34.jpg);
+}
+
+.section-block{
+    padding: 80px 20px;
+}
+
+.section-title{
+    font-family: Copperplate, Papyrus, fantasy;
+    font-weight: bold;
+    color: darkred;
+    margin-bottom: 30px;
+    text-align: center;
+    border-bottom: 3px solid darkred;
+    display: inline-block;
+    padding-bottom: 8px;
+}
+
+#about .container,
+#contact .container{
+    text-align: center;
+}
+
+.about-text {
+    max-width: 700px;
+    margin: 0 auto;
+    font-size: 18px;
+    line-height: 1.9;
+    color: #fff;
+    background: linear-gradient(135deg, rgba(139, 0, 0, 0.85), rgba(20, 0, 0, 0.9));
+    padding: 40px 45px;
+    border-radius: 16px;
+    border-left: 6px solid crimson;
+    box-shadow: 0 8px 32px rgba(139, 0, 0, 0.4), 0 2px 8px rgba(0,0,0,0.5);
+    position: relative;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    letter-spacing: 0.3px;
+    font-family: 'Cinzel', serif;
+}
+
+.about-text::before {
+    content: "\201C";
+    font-size: 100px;
+    color: crimson;
+    opacity: 0.3;
+    position: absolute;
+    top: -10px;
+    left: 15px;
+    font-family: Georgia, serif;
+    line-height: 1;
+}
+
+.about-text:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 16px 48px rgba(139, 0, 0, 0.6), 0 4px 12px rgba(0,0,0,0.6);
+}
+.project-card{
+    background-color: rgba(255,255,255,0.9);
+    border: 1px solid darkred;
+    border-radius: 10px;
+    padding: 20px;
+    height: 100%;
+    transition: transform 0.2s ease;
+}
+
+.project-card:hover{
+    transform: translateY(-5px);
+}
+
+.project-card h5{
+    color: darkred;
+    font-weight: bold;
+}
+
+.tech-stack{
+    font-size: 14px;
+    color: #555;
+}
+
+.project-btn{
+    background-color: darkred;
+    color: white;
+    border: none;
+}
+
+.project-btn:hover{
+    background-color: #8b0000;
+    color: white;
+}
+
+#contact p{
+    font-size: 18px;
+    font-weight: bold;
+    background-color: rgba(255,255,255,0.85);
+    display: inline-block;
+    padding: 10px 25px;
+    border-radius: 8px;
+    margin: 8px;
+}
+.welcome-text{
+    text-align: center;
+    font-family: Copperplate, Papyrus, fantasy;
+    color: darkred;
+    font-weight: bold;
+    font-size: 32px;
+    padding-top: 30px;
+}
+.skill-item{
+    margin: 25px 0;
+    cursor: pointer;
+}
+
+.skill-label{
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    font-family: Copperplate, Papyrus, fantasy;
+    color: darkred;
+    margin-bottom: 8px;
+    font-size: 16px;
+}
+
+.skill-bar{
+    background-color: rgba(255,255,255,0.4);
+    border: 2px solid darkred;
+    border-radius: 20px;
+    height: 22px;
+    overflow: hidden;
+}
+
+.skill-fill{
+    height: 100%;
+    width: 0%;
+    background-color: darkred;
+    border-radius: 20px;
+    transition: width 0.6s ease;
+}
+.contact-sub {
+    color: darkred;
+    font-size: 16px;
+    margin-bottom: 40px;
+    opacity: 0.85;
+}
+
+.contact-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.contact-card {
+    background: linear-gradient(135deg, rgba(139,0,0,0.85), rgba(20,0,0,0.9));
+    border: 1px solid crimson;
+    border-radius: 16px;
+    padding: 35px 30px;
+    width: 200px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 20px rgba(139,0,0,0.3);
+}
+
+.contact-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 35px rgba(139,0,0,0.6);
+}
+
+.contact-icon {
+    font-size: 36px;
+    color: crimson;
+    margin-bottom: 12px;
+}
+
+.contact-type {
+    font-family: Copperplate, Papyrus, fantasy;
+    color: #fff;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.contact-value {
+    color: #ffaaaa;
+    font-size: 13px;
+    margin: 0;
+    word-break: break-all;
+}
+
+.contact-link {
+    text-decoration: none;
+    color: #ffaaaa;
+    transition: color 0.2s;
+}
+
+.contact-link:hover {
+    color: #fff;
+}
